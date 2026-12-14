@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#E8EFE2" />
+  <circle cx="200" cy="130" r="46" fill="#244B36" opacity="0.12" />
+  <path
+    d="M222 104c-24 0-42 15-42 40 0 2.5.3 4.8.8 7 2.2.6 4.7.9 7.2.9 24 0 37-16 37-41 0-2.5-1-5-3-6.9zm-30.5 36.8c5.8-10.2 14.8-18 25.5-23-7.7 8.3-15 16.3-25.5 23z"
+    fill="#244B36"
+  />
+  <text
+    x="200"
+    y="206"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="16"
+    font-weight="600"
+    fill="#244B36"
+  >
+    Thendral Organics
+  </text>
+  <text
+    x="200"
+    y="228"
+    text-anchor="middle"
+    font-family="system-ui, sans-serif"
+    font-size="12"
+    fill="#55665B"
+  >
+    Fresh Harvest Pantry
+  </text>
+</svg>
