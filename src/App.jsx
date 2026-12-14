@@ -295,11 +295,19 @@ export default function App() {
       return;
     }
 
+    const apiBase = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
+    if (import.meta.env.PROD && !apiBase) {
+      setNewsletterMsg({
+        type: "info",
+        text: "Newsletter service requires a separately hosted backend (VITE_API_BASE_URL).",
+      });
+      return;
+    }
+
     setNewsletterLoading(true);
     setNewsletterMsg({ type: "", text: "" });
 
     try {
-      const apiBase = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
       const res = await fetch(`${apiBase}/api/newsletter/subscribe`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
